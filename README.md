@@ -1,3 +1,5 @@
+This is not that accurate, but first attempt at multiclass image classification, we will try again later.
+
 Note: This is actually multi-class classification, multilabel is a different thing
 
 https://www.kaggle.com/datasets/ziya07/bone-cancer-detection-dataset?resource=download
